@@ -94,6 +94,7 @@ create a pull request.
 | Edvin Lindqvist | [midwell](https://github.com/midwell) | Forsway | N |
 | Aditi Adurkar | [proxiima-centaurii](https://github.com/proxiima-centaurii) | Independent | N |
 | Ryo Kusnadi | [RyoKusnadi](https://github.com/RyoKusnadi) | - | N |
+| PerryLink | [PerryLink](https://github.com/PerryLink) | Independent | N |
 
 > NOTE:
 > The list of contributors and committers is not exhaustive.
